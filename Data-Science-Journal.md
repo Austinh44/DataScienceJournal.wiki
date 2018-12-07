@@ -1,5 +1,4 @@
-Welcome to the DataScienceJournal wiki!
-Original Journal Link: https://knuth.luther.edu:8443/user/hansau02/edit/Data%20Science%20Journal#
+Welcome to Austin Hansen's Data Science Journal wiki!
 
 Log 11.9: We finally found a very good data set. That is all about FIFA World Cup matches since the beginning of it's creation. There are 3 different data sets included. One with the results of every game played in all World Cup matches, the other shows attendance, home country, city's the games were played in, scores of the games. Then the 3rd one is all about player stats in the world cups. With this we can find out star players and see which players played well or the best in the World Cups.
 
